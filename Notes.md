@@ -25,3 +25,19 @@ https://diyhacking.com/arduino-mpu-6050-imu-sensor-tutorial/
 MPU-6050 6-axis accelerometer/gyroscope
 
 https://www.i2cdevlib.com/devices/mpu6050#source
+
+BlueTooth-HC05-Modules-How-To
+
+https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-To
+
+Modulo bluetooth HC
+
+http://www.pic-ap-board.eu/modulo-bluetooth-hc-05.html
+
+Reference   Language | Libraries | Comparison | Changes
+
+file:///D:/Programmi_Home/Arduino/Arduino-1.5.7/reference/index.html
+
+Comprendere il sensore GY-521 (giroscopio+accellerometro).. e' dura..
+
+http://forum.arduino.cc/index.php?topic=284035.0
