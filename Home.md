@@ -27,6 +27,6 @@ Set up in Desktop
 
 [Import code](https://github.com/sandro730/ESP8266/import)
 
-**git - la guida tascabile**
+## git - la guida tascabile
 
 [git - la guida tascabile](http://rogerdudler.github.io/git-guide/index.it.html)
