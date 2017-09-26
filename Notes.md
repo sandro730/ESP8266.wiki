@@ -36,7 +36,7 @@ http://www.pic-ap-board.eu/modulo-bluetooth-hc-05.html
 
 Reference   Language | Libraries | Comparison | Changes
 
-file:///D:/Programmi_Home/Arduino/Arduino-1.5.7/reference/index.html
+https://www.arduino.cc/en/Reference/HomePage
 
 Comprendere il sensore GY-521 (giroscopio+accellerometro).. e' dura..
 
