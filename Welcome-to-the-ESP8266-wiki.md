@@ -30,3 +30,5 @@ Set up in Desktop
 ## git - la guida tascabile
 
 [git - la guida tascabile](http://rogerdudler.github.io/git-guide/index.it.html)
+
+[git-cheat-sheet](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf)
