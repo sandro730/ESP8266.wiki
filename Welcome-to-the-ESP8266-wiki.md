@@ -2,14 +2,11 @@
 
 ## Quick setup — if you’ve done this kind of thing before
 
-Set up in Desktop
-
 [Set up in Desktop](x-github-client://openRepo/https://github.com/sandro730/ESP8266)
 
 [Set up in Desktop](https://github.com/sandro730/ESP8266.git)
 
 …or create a new repository on the command line
-
 
     echo "# ESP8266" >> README.md
     git init
