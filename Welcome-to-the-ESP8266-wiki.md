@@ -29,3 +29,11 @@
 [git - la guida tascabile](http://rogerdudler.github.io/git-guide/index.it.html)
 
 [git-cheat-sheet](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf)
+
+[git - la guida tascabile](http://rogerdudler.github.io/git-guide/index.it.html)
+
+![](https://github.com/sandro730/ESP8266/blob/master/images/nano.pdf)
+
+![Git Cheat Sheet](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.pdf)
+
+![Git Cheat Sheet](http://www.cheat-sheets.org/saved-copy/git-cheat-sheet.png)
